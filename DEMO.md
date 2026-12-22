@@ -1,9 +1,9 @@
 # Demo walkthrough (2–3 minutes)
 
 - [Live application](https://vikash219.github.io/rag-reliability-lab/)
-- [50-second captioned walkthrough (MP4)](https://github.com/vikash219/rag-reliability-lab/releases/download/v0.2.1-preview/RAG_Reliability_Lab_Demo.mp4)
+- [60-second captioned walkthrough (MP4)](https://github.com/vikash219/rag-reliability-lab/releases/download/v0.3.0-preview/RAG_Reliability_Lab_Full_Demo.mp4)
 
-The video captures the lexical dashboard, answer audit, and browser-only playground. The full walkthrough below also includes the neural experiment when a report is available.
+The video captures the lexical and neural dashboards, answer audit, and browser-only playground.
 
 1. Open the dashboard: explain the 5,183 real abstracts and 300 test queries.
 2. Compare lexical vs neural runs, select Recall and nDCG, then explain

@@ -1,6 +1,6 @@
 # RAG Reliability Lab
 
-[![Tests](https://github.com/vikash219/rag-reliability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/vikash219/rag-reliability-lab/actions/workflows/ci.yml) · [Live dashboard](https://vikash219.github.io/rag-reliability-lab/) · [Demo video](https://github.com/vikash219/rag-reliability-lab/releases/download/v0.2.1-preview/RAG_Reliability_Lab_Demo.mp4)
+[![Tests](https://github.com/vikash219/rag-reliability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/vikash219/rag-reliability-lab/actions/workflows/ci.yml) · [Live dashboard](https://vikash219.github.io/rag-reliability-lab/) · [Demo video](https://github.com/vikash219/rag-reliability-lab/releases/download/v0.3.0-preview/RAG_Reliability_Lab_Full_Demo.mp4)
 
 Open-source toolkit for measuring and debugging retrieval and grounded-answer reliability. Built for independent engineering experiments using public benchmarks and synthetic examples, not confidential customer data.
 
