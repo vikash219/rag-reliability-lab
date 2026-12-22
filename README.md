@@ -1,5 +1,7 @@
 # RAG Reliability Lab
 
+[![Tests](https://github.com/vikash219/rag-reliability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/vikash219/rag-reliability-lab/actions/workflows/ci.yml) · [Live dashboard](https://vikash219.github.io/rag-reliability-lab/)
+
 Open-source toolkit for measuring and debugging retrieval and grounded-answer reliability. Built for independent engineering experiments using public benchmarks and synthetic examples, not confidential customer data.
 
 ## Run the dashboard
@@ -12,7 +14,7 @@ python server.py
 python run_tests.py
 ```
 
-Compare retrieval experiments, filter failure categories, inspect ranked versus labelled document IDs, review the answer audit, and try the local document playground. The static dashboard also supports hosting without a backend; in that mode the playground is disabled.
+Compare retrieval experiments, filter failure categories, inspect ranked versus labelled document IDs, review the answer audit, and try the local document playground. Try the [public browser demo](https://vikash219.github.io/rag-reliability-lab/). The static dashboard runs lexical retrieval and extractive quote checks locally in your browser without sending documents to a server. Optional LLM mode requires the local Python API.
 
 ## Reproducible evidence
 

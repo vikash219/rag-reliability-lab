@@ -70,7 +70,7 @@ def search_and_answer(query, docs, method="bm25", k=5):
         raise ValueError("query must be 1–2000 characters")
     if not isinstance(docs,list) or not 1<=len(docs)<=100:
         raise ValueError("provide 1–100 documents")
-    if not isinstance(k,int) or not 1<=k<=10:
+    if type(k) is not int or not 1<=k<=10:
         raise ValueError("k must be 1–10")
     if method not in ("bm25","overlap","tfidf"):
         raise ValueError("unknown search method")
