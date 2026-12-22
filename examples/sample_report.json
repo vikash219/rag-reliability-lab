@@ -1,0 +1,162 @@
+{
+  "k": 3,
+  "query_count": 6,
+  "methods": {
+    "overlap": {
+      "macro": {
+        "precision": 0.333333,
+        "recall": 1.0,
+        "mrr": 1.0,
+        "ndcg": 1.0
+      },
+      "queries": [
+        {
+          "id": "q1",
+          "retrieved": [
+            "d1",
+            "d4",
+            "d2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "q2",
+          "retrieved": [
+            "d2",
+            "d6",
+            "d5"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "q3",
+          "retrieved": [
+            "d3"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "q4",
+          "retrieved": [
+            "d4",
+            "d1",
+            "d2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "q5",
+          "retrieved": [
+            "d5",
+            "d2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "q6",
+          "retrieved": [
+            "d6",
+            "d3"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      ]
+    },
+    "bm25": {
+      "macro": {
+        "precision": 0.333333,
+        "recall": 1.0,
+        "mrr": 0.916667,
+        "ndcg": 0.938488
+      },
+      "queries": [
+        {
+          "id": "q1",
+          "retrieved": [
+            "d1",
+            "d4",
+            "d2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "q2",
+          "retrieved": [
+            "d6",
+            "d2",
+            "d5"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "id": "q3",
+          "retrieved": [
+            "d3"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "q4",
+          "retrieved": [
+            "d4",
+            "d1",
+            "d2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "q5",
+          "retrieved": [
+            "d5",
+            "d2"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "q6",
+          "retrieved": [
+            "d6",
+            "d3"
+          ],
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        }
+      ]
+    }
+  }
+}
