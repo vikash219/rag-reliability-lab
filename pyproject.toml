@@ -1,7 +1,7 @@
 [project]
 name = "rag-reliability-lab"
-version = "0.1.0"
-description = "Offline labelled retrieval evaluation starter"
+version = "0.2.0"
+description = "Retrieval and grounded-answer reliability audit toolkit"
 requires-python = ">=3.10"
 dependencies = []
 

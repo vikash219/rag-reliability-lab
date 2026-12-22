@@ -1,0 +1,2424 @@
+{
+  "source": "https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json",
+  "sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+  "split": "dev-v2.0",
+  "sampling": "150 answerable + 150 unanswerable selected by sorted SHA-256(question ID)",
+  "count": 300,
+  "mode": "oracle passage, lexical extractive sentence baseline (no LLM)",
+  "metrics": {
+    "exact_match": 0.326667,
+    "token_f1": 0.382224,
+    "unanswerable_abstention": 0.653333,
+    "answerable_response": 0.48,
+    "valid_quote_rate": 1,
+    "answered_count": 124
+  },
+  "limitations": [
+    "Sentence extraction is scored against short labelled spans, not equivalent-answer judgement.",
+    "Oracle passage is supplied, so this is not end-to-end RAG.",
+    "Quote validity checks source presence only, not factual correctness.",
+    "Balanced sample is not the full development split."
+  ],
+  "queries": [
+    {
+      "id": "57263677ec44d21400f3dc49",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.17857142857142858,
+      "quote_valid": true
+    },
+    {
+      "id": "571090abb654c5140001f997",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "571153422419e3140095557e",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5730b6592461fd1900a9cfcf",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5705e63175f01819005e7724",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5728510f4b864d1900164937",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5727aeac3acd2414000de98a",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57265700dd62a815002e8212",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.5,
+      "quote_valid": true
+    },
+    {
+      "id": "57264684708984140094c126",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57268bf9dd62a815002e890b",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.11764705882352941,
+      "quote_valid": true
+    },
+    {
+      "id": "5730035e04bcaa1900d77002",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.2,
+      "quote_valid": true
+    },
+    {
+      "id": "5728eff82ca10214002daade",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.17391304347826086,
+      "quote_valid": true
+    },
+    {
+      "id": "572fc8a904bcaa1900d76d1f",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.17647058823529413,
+      "quote_valid": true
+    },
+    {
+      "id": "5705e63175f01819005e7720",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.09090909090909091,
+      "quote_valid": true
+    },
+    {
+      "id": "57378e311c456719005744b3",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5725c69738643c19005accbb",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572fbb04a23a5019007fc8f8",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.19047619047619047,
+      "quote_valid": true
+    },
+    {
+      "id": "5727f7523acd2414000df110",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572feddda23a5019007fcb5f",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572647935951b619008f6eca",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57376828c3c5551400e51ebd",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.13953488372093023,
+      "quote_valid": true
+    },
+    {
+      "id": "57281edd3acd2414000df4eb",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.46153846153846156,
+      "quote_valid": true
+    },
+    {
+      "id": "5725cfd0271a42140099d225",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.1,
+      "quote_valid": true
+    },
+    {
+      "id": "57114e8d50c2381900b54a5b",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57299a6f6aef051400155018",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572941273f37b319004781af",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57269424dd62a815002e8a20",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "570d3468b3d812140066d547",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5725c28a271a42140099d14f",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.6666666666666666,
+      "quote_valid": true
+    },
+    {
+      "id": "570d4329fed7b91900d45dd8",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.25,
+      "quote_valid": true
+    },
+    {
+      "id": "5711651050c2381900b54acc",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "571ce7f25efbb31900334e3e",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572750e8dd62a815002e9af3",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.43243243243243246,
+      "quote_valid": true
+    },
+    {
+      "id": "570961aa200fba1400367f16",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.2,
+      "quote_valid": true
+    },
+    {
+      "id": "57264a0ef1498d1400e8db43",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5728ec6a4b864d19001650ab",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572ffd75b2c2fd14005686e9",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57115f652419e314009555bc",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5728d63c4b864d1900164f1b",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5729fb003f37b31900478629",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572686ac5951b619008f75ad",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.4444444444444444,
+      "quote_valid": true
+    },
+    {
+      "id": "571c91c8dd7acb1400e4c10a",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57274d9bf1498d1400e8f5f9",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.18181818181818182,
+      "quote_valid": true
+    },
+    {
+      "id": "571135b8a58dae1900cd6d0e",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.15384615384615385,
+      "quote_valid": true
+    },
+    {
+      "id": "572648ed5951b619008f6f06",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572a1a5c6aef051400155286",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.09302325581395349,
+      "quote_valid": true
+    },
+    {
+      "id": "571c83f3dd7acb1400e4c0db",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.15384615384615385,
+      "quote_valid": true
+    },
+    {
+      "id": "572869b84b864d19001649b1",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57335fcad058e614000b5974",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57297781af94a219006aa4a7",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.6101694915254238,
+      "quote_valid": true
+    },
+    {
+      "id": "572751b4708984140094dc1b",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.19047619047619047,
+      "quote_valid": true
+    },
+    {
+      "id": "57274beff1498d1400e8f5e7",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5728e5224b864d1900165035",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57332b66d058e614000b575b",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.06896551724137931,
+      "quote_valid": true
+    },
+    {
+      "id": "5711623e50c2381900b54aba",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.23529411764705882,
+      "quote_valid": true
+    },
+    {
+      "id": "57293e221d046914007791d7",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57094ca7efce8f15003a7dd9",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.18181818181818182,
+      "quote_valid": true
+    },
+    {
+      "id": "57300f8504bcaa1900d770d5",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.2,
+      "quote_valid": true
+    },
+    {
+      "id": "571c8539dd7acb1400e4c0e4",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.2631578947368421,
+      "quote_valid": true
+    },
+    {
+      "id": "573004bf947a6a140053cf57",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.09090909090909091,
+      "quote_valid": true
+    },
+    {
+      "id": "572881704b864d1900164a52",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.5882352941176471,
+      "quote_valid": true
+    },
+    {
+      "id": "571163172419e314009555e9",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.23529411764705882,
+      "quote_valid": true
+    },
+    {
+      "id": "57286bb84b864d19001649c8",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572fd6aa04bcaa1900d76da3",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.14634146341463414,
+      "quote_valid": true
+    },
+    {
+      "id": "570d4c3bfed7b91900d45e31",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.09523809523809523,
+      "quote_valid": true
+    },
+    {
+      "id": "572f6a0ba23a5019007fc5eb",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.2222222222222222,
+      "quote_valid": true
+    },
+    {
+      "id": "57335fcad058e614000b5971",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.42105263157894735,
+      "quote_valid": true
+    },
+    {
+      "id": "5725ca4389a1e219009abeb4",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.17647058823529413,
+      "quote_valid": true
+    },
+    {
+      "id": "5705e33f52bb891400689650",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57300bf504bcaa1900d77088",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572a0bebaf94a219006aa772",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572669a9dd62a815002e8418",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.10526315789473684,
+      "quote_valid": true
+    },
+    {
+      "id": "5728170d3acd2414000df445",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572f60f4947a6a140053c8ee",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.23076923076923078,
+      "quote_valid": true
+    },
+    {
+      "id": "57379ed81c456719005744d5",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5737a25ac3c5551400e51f53",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.21052631578947367,
+      "quote_valid": true
+    },
+    {
+      "id": "56e16182e3433e1400422e28",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.17647058823529413,
+      "quote_valid": true
+    },
+    {
+      "id": "56e1b169cd28a01900c67a75",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "56de49a8cffd8e1900b4b7a9",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.2608695652173913,
+      "quote_valid": true
+    },
+    {
+      "id": "573007fab2c2fd140056876e",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.15384615384615385,
+      "quote_valid": true
+    },
+    {
+      "id": "5733ef47d058e614000b662d",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57115bf350c2381900b54a96",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572fc043a23a5019007fc961",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.2857142857142857,
+      "quote_valid": true
+    },
+    {
+      "id": "57274beff1498d1400e8f5e5",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572fbfa504bcaa1900d76c76",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57373a9fc3c5551400e51e7d",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.09523809523809523,
+      "quote_valid": true
+    },
+    {
+      "id": "57306797396df919000960f0",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572a12381d0469140077972b",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5727c55bff5b5019007d94d0",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "573362b94776f41900660978",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.07692307692307693,
+      "quote_valid": true
+    },
+    {
+      "id": "57274eca5951b619008f8801",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.08333333333333333,
+      "quote_valid": true
+    },
+    {
+      "id": "572fc043a23a5019007fc95e",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572683f95951b619008f7526",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5726e3c4dd62a815002e9407",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.1,
+      "quote_valid": true
+    },
+    {
+      "id": "57264845f1498d1400e8db0c",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57107a3ea58dae1900cd69de",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572fadcbb2c2fd140056832c",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572fdb17b2c2fd1400568521",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572ff35f947a6a140053ce68",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.3333333333333333,
+      "quote_valid": true
+    },
+    {
+      "id": "57264a74708984140094c18f",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57107d73b654c5140001f91e",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "573766251c45671900574471",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57264865dd62a815002e8064",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.125,
+      "quote_valid": true
+    },
+    {
+      "id": "57339ad74776f41900660e8a",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572fb059947a6a140053cb81",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.6086956521739131,
+      "quote_valid": true
+    },
+    {
+      "id": "572faf74b2c2fd1400568347",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.45161290322580644,
+      "quote_valid": true
+    },
+    {
+      "id": "57286bb84b864d19001649ca",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.3076923076923077,
+      "quote_valid": true
+    },
+    {
+      "id": "56e1ee4de3433e1400423210",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5726f48df1498d1400e8f0db",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572987e46aef051400154fa6",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57293d116aef051400154bca",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.23529411764705882,
+      "quote_valid": true
+    },
+    {
+      "id": "5725f2c838643c19005aceed",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.21052631578947367,
+      "quote_valid": true
+    },
+    {
+      "id": "57275409708984140094dc37",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.10810810810810811,
+      "quote_valid": true
+    },
+    {
+      "id": "5725ec8289a1e219009ac0b2",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.2222222222222222,
+      "quote_valid": true
+    },
+    {
+      "id": "57113639a58dae1900cd6d1b",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.42105263157894735,
+      "quote_valid": true
+    },
+    {
+      "id": "57284618ff5b5019007da0a9",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572673f5708984140094c69d",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.13333333333333333,
+      "quote_valid": true
+    },
+    {
+      "id": "57268220f1498d1400e8e216",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.11764705882352941,
+      "quote_valid": true
+    },
+    {
+      "id": "5729edd56aef051400155112",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.35294117647058826,
+      "quote_valid": true
+    },
+    {
+      "id": "570d529fb3d812140066d6bd",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5733dab4d058e614000b6409",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "570d529fb3d812140066d6be",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5726db5add62a815002e92d7",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572faf74b2c2fd1400568348",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572a12381d0469140077972e",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.14814814814814814,
+      "quote_valid": true
+    },
+    {
+      "id": "572695285951b619008f774b",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.3,
+      "quote_valid": true
+    },
+    {
+      "id": "572ffa79a23a5019007fcbec",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5725f6e138643c19005acf1a",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.18181818181818182,
+      "quote_valid": true
+    },
+    {
+      "id": "5725f7cd38643c19005acf24",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572863c72ca10214002da2d4",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.42105263157894735,
+      "quote_valid": true
+    },
+    {
+      "id": "5728facd4b864d1900165174",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572f64ccb2c2fd14005680b7",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5737a5931c456719005744eb",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.14814814814814814,
+      "quote_valid": true
+    },
+    {
+      "id": "57267947f1498d1400e8e0ed",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.26666666666666666,
+      "quote_valid": true
+    },
+    {
+      "id": "57283f014b864d19001647e8",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572634a789a1e219009ac56f",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.4406779661016949,
+      "quote_valid": true
+    },
+    {
+      "id": "57111380a58dae1900cd6bd6",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57274712708984140094dbad",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57339c16d058e614000b5ec5",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.1111111111111111,
+      "quote_valid": true
+    },
+    {
+      "id": "573755afc3c5551400e51eb5",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.21428571428571427,
+      "quote_valid": true
+    },
+    {
+      "id": "56e1f10ee3433e1400423225",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.21428571428571427,
+      "quote_valid": true
+    },
+    {
+      "id": "57265746dd62a815002e8218",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.09302325581395349,
+      "quote_valid": true
+    },
+    {
+      "id": "571a52cb4faf5e1900b8a969",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572827fc3acd2414000df5be",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "572a064a3f37b3190047865d",
+      "answerable": true,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.09090909090909091,
+      "quote_valid": true
+    },
+    {
+      "id": "57332b66d058e614000b575c",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "571136b8a58dae1900cd6d23",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5727ec062ca10214002d99b8",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "56e1a38de3433e1400423060",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "57264a0ef1498d1400e8db40",
+      "answerable": true,
+      "abstained": true,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad25f29d7d075001a428f60",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a25fa34c93d92001a400370",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a6659d3846392001a1e1b0f",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad24e85d7d075001a428c52",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad4d55f5b96ef001a10a278",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a0c99fcf5590b0018dab4a8",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a836273e60761001a2eb640",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5acff73377cf76001a68668c",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad4bdbd5b96ef001a109edc",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a0c7fb2f5590b0018dab446",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a592c9d3e1742001a15cfd7",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a1c60f0b4fb5d0018714611",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad50de85b96ef001a10ab12",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a58db973e1742001a15ce4e",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a38d6e6a4b263001a8c1952",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad56d3e5b96ef001a10ae87",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a38c6bca4b263001a8c1915",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad242e5d7d075001a4289a4",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad14d8e645df0001a2d16b6",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a2ec77ba83784001a7d2466",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a668172f038b7001ab0befa",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad01a6277cf76001a686a0c",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a38baa2a4b263001a8c18dd",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5acf8c4b77cf76001a6851bc",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad25553d7d075001a428d36",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a2350d582b03a001a4aa774",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad4d0ca5b96ef001a10a198",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a3e582e378766001a0025a1",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad4df065b96ef001a10a4f7",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad02ee077cf76001a686d58",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a2c0fb8bfd06b001a5ae9bb",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad11374645df0001a2d0c6e",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad26367d7d075001a4290fe",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad40346604f3c001a3ffd73",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5acfe78477cf76001a6863e6",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad4d2d65b96ef001a10a1f9",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad419f8604f3c001a400499",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad2649ad7d075001a429162",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad2b72fd7d075001a42a023",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad4df065b96ef001a10a4f6",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad3a342604f3c001a3fea5c",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a7b456121c2de001afe9e2a",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a5915cd3e1742001a15cf76",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a0c6a7ef5590b0018dab3f8",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a820c4931013a001a335146",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a2ec98aa83784001a7d247b",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad02fdf77cf76001a686d98",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad50bb95b96ef001a10aab1",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad565575b96ef001a10adb2",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad268a9d7d075001a429281",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad3bbcc604f3c001a3feece",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a2ed42fa83784001a7d24fb",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad02de177cf76001a686d18",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a582cfa770dc0001aef0014",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad0301577cf76001a686db5",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad41813604f3c001a4003e1",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad40b55604f3c001a3ffffb",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5acfed0b77cf76001a686525",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a678908f038b7001ab0c297",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad2bcdfd7d075001a42a0b0",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad40ec6604f3c001a400130",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a6ce4164eec6b001a80a681",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a893bd73b2508001a72a549",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a25e0a9ef59cd001a623d01",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a678dcef038b7001ab0c2ba",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad01f0f77cf76001a686ac4",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad03d2277cf76001a686ecf",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad54e7c5b96ef001a10ac76",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a580070770dc0001aeeff3a",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad241c7d7d075001a42897a",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a2eced7a83784001a7d24b3",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5acfe95877cf76001a686444",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a7b0e2221c2de001afe9d18",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a2ed246a83784001a7d24e4",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a25ade0ef59cd001a623c44",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a58e9133e1742001a15cea6",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad24b60d7d075001a428be8",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a636ede68151a001a9222d6",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad01e4677cf76001a686aa8",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad4fd0f5b96ef001a10a89a",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a1c836ab4fb5d0018714639",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a6688fcf038b7001ab0bf6d",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad21e1ad7d075001a42846e",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad545545b96ef001a10ac07",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad26d27d7d075001a4293c4",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a3e2dc0378766001a0024c7",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad03aa977cf76001a686e89",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad54e7c5b96ef001a10ac7a",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad4f40c5b96ef001a10a777",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5acf86ff77cf76001a6850fc",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a38bbe3a4b263001a8c18e7",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad24a2ad7d075001a428bb8",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad40a0e604f3c001a3fff7a",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a3e488b378766001a00253d",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad2660dd7d075001a4291d8",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a2358cc82b03a001a4aa798",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad02fdf77cf76001a686d9c",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a3e539a378766001a00258f",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad3f350604f3c001a3ff8f0",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a8224ea31013a001a33524d",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad561c85b96ef001a10ad3d",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad24600d7d075001a428acb",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad26420d7d075001a429138",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a1c8e0bb4fb5d00187146c7",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a592e733e1742001a15cff7",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad28a54d7d075001a4299a8",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a57cc97770dc0001aeefd88",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a580ab1770dc0001aeeff7c",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad2bb5fd7d075001a42a084",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a664314c2b11c001a425edd",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a25a8e9ef59cd001a623c21",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a58db973e1742001a15ce4f",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad4db9f5b96ef001a10a43e",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad26c87d7d075001a429399",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad41260604f3c001a400240",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5acf9f9877cf76001a6855b6",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad40762604f3c001a3ffe99",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad5501f5b96ef001a10ac90",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad3a79a604f3c001a3fead5",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad27294d7d075001a42949d",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad405f0604f3c001a3ffe2e",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad26105d7d075001a428ff4",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad404a6604f3c001a3ffde1",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad040d977cf76001a686ef7",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad14573645df0001a2d14b4",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad15170645df0001a2d1738",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a58d33e3e1742001a15ce3c",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad4c94f5b96ef001a10a098",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a3e488b378766001a00253b",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad5489b5b96ef001a10ac2e",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad3b147604f3c001a3fecd8",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a89128d3b2508001a72a497",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad261bad7d075001a429051",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a7b103b21c2de001afe9d34",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad403df604f3c001a3ffd9b",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a669a2cf038b7001ab0c048",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a57f487770dc0001aeeff00",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a3e307f378766001a0024db",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a678f35f038b7001ab0c2c8",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a5645196349e2001acdccff",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5acff4b177cf76001a686615",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad4ca235b96ef001a10a0b8",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a89320b3b2508001a72a510",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a590de93e1742001a15cf58",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5a605b5ee9e1cc001a33cd3e",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a75082a97ca42001a521df5",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad24b60d7d075001a428be4",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5a6381d868151a001a922325",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    },
+    {
+      "id": "5ad02f5777cf76001a686d88",
+      "answerable": false,
+      "abstained": true,
+      "exact_match": 1,
+      "token_f1": 1.0,
+      "quote_valid": null
+    },
+    {
+      "id": "5ad406e9604f3c001a3ffe7e",
+      "answerable": false,
+      "abstained": false,
+      "exact_match": 0,
+      "token_f1": 0.0,
+      "quote_valid": true
+    }
+  ]
+}
