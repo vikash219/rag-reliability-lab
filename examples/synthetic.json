@@ -1,0 +1,18 @@
+{
+  "documents": [
+    {"id":"d1","text":"A return requires a receipt and must be requested within 30 days."},
+    {"id":"d2","text":"The invoice must include a purchase order, currency and tax amount."},
+    {"id":"d3","text":"Employees reset passwords through the identity portal with multifactor authentication."},
+    {"id":"d4","text":"A refund is issued to the original payment method after inspection."},
+    {"id":"d5","text":"For invoice disputes, contact accounts payable with the invoice number."},
+    {"id":"d6","text":"Support tickets for authentication issues should include the error message."}
+  ],
+  "questions":[
+    {"id":"q1","query":"How many days to request a return?","relevant":["d1"]},
+    {"id":"q2","query":"What should an invoice include?","relevant":["d2"]},
+    {"id":"q3","query":"How do employees reset passwords?","relevant":["d3"]},
+    {"id":"q4","query":"Where is a refund issued?","relevant":["d4"]},
+    {"id":"q5","query":"Who handles invoice disputes?","relevant":["d5"]},
+    {"id":"q6","query":"Where do authentication issues get reported?","relevant":["d6"]}
+  ]
+}
