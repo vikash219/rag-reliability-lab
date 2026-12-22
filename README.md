@@ -1,6 +1,6 @@
 # RAG Reliability Lab
 
-[![Tests](https://github.com/vikash219/rag-reliability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/vikash219/rag-reliability-lab/actions/workflows/ci.yml) · [Live dashboard](https://vikash219.github.io/rag-reliability-lab/)
+[![Tests](https://github.com/vikash219/rag-reliability-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/vikash219/rag-reliability-lab/actions/workflows/ci.yml) · [Live dashboard](https://vikash219.github.io/rag-reliability-lab/) · [Demo video](https://github.com/vikash219/rag-reliability-lab/releases/download/v0.2.1-preview/RAG_Reliability_Lab_Demo.mp4)
 
 Open-source toolkit for measuring and debugging retrieval and grounded-answer reliability. Built for independent engineering experiments using public benchmarks and synthetic examples, not confidential customer data.
 
@@ -24,12 +24,23 @@ Compare retrieval experiments, filter failure categories, inspect ranked versus 
 | [Neural retrieval](MODEL_DOWNLOADS.md) | BEIR SciFact | MiniLM ONNX embedding, semantic RRF, cross-encoder reranking |
 | [Answer audit](MODEL_DOWNLOADS.md) | SQuAD 2.0 dev, deterministic balanced 300-question sample | Oracle passage, extractive baseline, EM/F1 and abstention |
 
-Previous lexical run: BM25 recall@10 **78.76%**, nDCG@10 **66.05%**;
+Reproduced lexical benchmark: BM25 recall@10 **78.76%**, nDCG@10 **66.05%**;
 lexical RRF recall@10 **79.85%**, nDCG@10 **66.01%**. Fusion improved
 recall but not ranking quality. SQuAD baseline token F1 **38.22%**,
 abstention on unanswerable questions **65.33%**, response on answerable
 questions **48%**. Every returned extractive quote occurred in its supplied
 passage, but that does not establish answer correctness.
+
+## Neural retrieval: full SciFact test split
+
+| Method | Recall@10 | nDCG@10 | Mean query time (local CPU) |
+| --- | ---: | ---: | ---: |
+| BM25 | 78.76% | 66.05% | 24.7 ms |
+| Dense MiniLM | 77.37% | 61.85% | 16.1 ms |
+| Semantic RRF | **81.72%** | **67.34%** | 41.3 ms |
+| Cross-encoder reranking | 77.93% | 62.03% | 1,491.1 ms |
+
+Semantic RRF improved recall by 2.96 percentage points and nDCG by 1.30 points versus BM25. The cross-encoder regressed in this configuration; a more complex ranker is not automatically better. Semantic fusion reduced missing-from-pool cases from 32 to 14. The experiment used fixed settings, quantized CPU ONNX models, a 128-token limit and 20 reranked candidates; no test-set tuning. Local timing excludes the 589-second dense indexing step and is not a production SLA. See [full per-query report](neural_report.json), including dataset and model hashes.
 
 ## Architecture
 

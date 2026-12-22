@@ -14,7 +14,7 @@ curl -fL "$E/onnx/model_quint8_avx2.onnx" -o models/embedding/model.onnx
 curl -fL "$R/tokenizer.json" -o models/reranker/tokenizer.json
 curl -fL "$R/onnx/model_quint8_avx2.onnx" -o models/reranker/model.onnx
 curl -fL https://public.ukp.informatik.tu-darmstadt.de/thakur/BEIR/datasets/scifact.zip -o scifact.zip
-python neural_benchmark.py scifact.zip --embedding models/embedding --reranker models/reranker
+python neural_benchmark.py scifact.zip --embedding models/embedding --reranker models/reranker --threads 1 --max-tokens 128
 curl -fL https://rajpurkar.github.io/SQuAD-explorer/dataset/dev-v2.0.json -o squad-dev-v2.json
 python squad_benchmark.py squad-dev-v2.json
 ```
@@ -39,3 +39,5 @@ Sources:
 - [SQuAD](https://rajpurkar.github.io/SQuAD-explorer/)
 - [Embedding model](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
 - [Reranker](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2)
+
+Published full run: 5,183 documents and 300 test queries, 128 tokens, 1 ONNX intra-op thread. See [neural_report.json](neural_report.json). Lexical and SQuAD reports were also reproduced exactly.
