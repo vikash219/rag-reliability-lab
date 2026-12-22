@@ -1,12 +1,27 @@
 name: Test
 on: [push, pull_request]
+permissions:
+  contents: read
 jobs:
   unittest:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.12']
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
-      - run: python -m unittest discover -s tests -v
+          python-version: ${{ matrix.python }}
+      - run: python run_tests.py
       - run: python -m raglab examples/synthetic.json --k 3
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t raglab-ci .
+      - run: |
+          docker run --rm -d --name raglab-ci -p 127.0.0.1:8765:8000 raglab-ci
+          trap 'docker stop raglab-ci' EXIT
+          curl --fail --retry 10 --retry-connrefused http://127.0.0.1:8765/api/health
+          curl --fail http://127.0.0.1:8765/ -o /dev/null
