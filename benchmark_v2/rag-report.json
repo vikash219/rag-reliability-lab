@@ -1,0 +1,133 @@
+{
+  "task": "rag",
+  "mode": "actual local LLM generation, literal source gate",
+  "model": {
+    "name": "qwen2.5-0.5b-instruct",
+    "architecture": "qwen2",
+    "file_type": "15",
+    "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "llama_cpp_python": "0.3.38",
+    "n_ctx": 1024,
+    "threads": 2,
+    "seed": 42,
+    "temperature": 0
+  },
+  "sample": 6,
+  "exact_match": 0,
+  "mean_token_f1": 0.1213235294117647,
+  "source_exact_rate": 0.3333333333333333,
+  "gated_exact_match": 0,
+  "gated_mean_f1": 0.0,
+  "gold_context_hit_rate": 0.6666666666666666,
+  "median_seconds": 3.1447000000000003,
+  "rows": [
+    {
+      "id": "5730035e04bcaa1900d77002",
+      "source": "73a99f0461b7af7f",
+      "gold_context_hit": false,
+      "context_sha256": "5c2f4fc18b23e9b6edb56fe0fbc3d06042a4d34289807c626b06078890ff3065",
+      "answer_sha256": "9835b1f713165e3fe688e4b96ca52402679df819718b141a4788283149b3992b",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "literal_source": false,
+      "gated_exact": false,
+      "gated_f1": 0,
+      "seconds": 3.4974,
+      "tokens": {
+        "prompt_tokens": 243,
+        "completion_tokens": 8,
+        "total_tokens": 251
+      }
+    },
+    {
+      "id": "572751b4708984140094dc1b",
+      "source": "fb32ec615c2e07bb",
+      "gold_context_hit": true,
+      "context_sha256": "0e1560b33ab1f933fc73de6d686f047c067eb369cc08b6bd463217de1e0437bf",
+      "answer_sha256": "7839bce7b2b3c5b07a5f0511cfccf393079145aa0ddfd77c29dec84749572833",
+      "exact_match": false,
+      "token_f1": 0.375,
+      "literal_source": false,
+      "gated_exact": false,
+      "gated_f1": 0,
+      "seconds": 3.1896,
+      "tokens": {
+        "prompt_tokens": 218,
+        "completion_tokens": 14,
+        "total_tokens": 232
+      }
+    },
+    {
+      "id": "57274eca5951b619008f8801",
+      "source": "d9282e3948fcb904",
+      "gold_context_hit": true,
+      "context_sha256": "46ceed087a89c8c5146679d04d65800e1d5b68fadcd272ac5f73357c18ad83be",
+      "answer_sha256": "ce443c6c565fd26bedcba9069ac08fdefa35536833b5790c686c176ef8d042af",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "literal_source": true,
+      "gated_exact": false,
+      "gated_f1": 0.0,
+      "seconds": 3.0998,
+      "tokens": {
+        "prompt_tokens": 292,
+        "completion_tokens": 6,
+        "total_tokens": 298
+      }
+    },
+    {
+      "id": "5728facd4b864d1900165174",
+      "source": "932f3808900e7d67",
+      "gold_context_hit": false,
+      "context_sha256": "b0b415698a08be3715334c86bcf911274e5b53530b1037d075a0f6e9107df2ea",
+      "answer_sha256": "f738d3601a7b0f6d01fc1b0194408a7065e894a8be26d63c6d95ee768f4f1958",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "literal_source": false,
+      "gated_exact": false,
+      "gated_f1": 0,
+      "seconds": 4.0909,
+      "tokens": {
+        "prompt_tokens": 370,
+        "completion_tokens": 24,
+        "total_tokens": 394
+      }
+    },
+    {
+      "id": "57097d63ed30961900e841ff",
+      "source": "bcc48467e040c678",
+      "gold_context_hit": true,
+      "context_sha256": "b2f898736ced32b61db0cde936335f49239327adee65e1a41c575fc7d1f644c5",
+      "answer_sha256": "eb2b39af9b93a1216c17695ddb39916ad58a8092bf5dccfd5061b334cd3ae2bf",
+      "exact_match": false,
+      "token_f1": 0.0,
+      "literal_source": true,
+      "gated_exact": false,
+      "gated_f1": 0.0,
+      "seconds": 2.4539,
+      "tokens": {
+        "prompt_tokens": 163,
+        "completion_tokens": 22,
+        "total_tokens": 185
+      }
+    },
+    {
+      "id": "572ffb02b2c2fd14005686b9",
+      "source": "6bfea4759291c2d0",
+      "gold_context_hit": true,
+      "context_sha256": "a38345a7ecdd441e34d4cf32d9e5e2d6984d33e6becad500456638aba80cfa88",
+      "answer_sha256": "235fe173665c943cc90b92719453c0d39fd4e2a2581bcd1026ab634303f63815",
+      "exact_match": false,
+      "token_f1": 0.35294117647058826,
+      "literal_source": false,
+      "gated_exact": false,
+      "gated_f1": 0,
+      "seconds": 2.813,
+      "tokens": {
+        "prompt_tokens": 199,
+        "completion_tokens": 15,
+        "total_tokens": 214
+      }
+    }
+  ]
+}
