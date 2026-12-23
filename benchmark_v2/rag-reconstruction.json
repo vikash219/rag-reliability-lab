@@ -1,0 +1,20 @@
+{
+  "task": "rag",
+  "source_blob_checks": "passed",
+  "samples": {
+    "corpus-docs.json": {
+      "count": 1204,
+      "identical_to_original_inputs": true,
+      "canonical_sha256": "3456904d54cdcb46132777c530c93caf4e7db77466b5c1cd43a2a807dcb9a2e3"
+    },
+    "qa.json": {
+      "count": 12,
+      "identical_to_original_inputs": true,
+      "canonical_sha256": "65c620e0311ee9c8e6852d1c6e5f7145a07215e4393a9f4f12a57f40f5c51a90"
+    }
+  },
+  "full_eligible_cases": {
+    "corpus-docs.json": 1204,
+    "qa.json": 240
+  }
+}
