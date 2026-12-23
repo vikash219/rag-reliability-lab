@@ -1,0 +1,59 @@
+name: Full shared knowledge generation benchmark
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/full-shared-qa.yml']
+permissions:
+  contents: read
+concurrency:
+  group: shared-qa-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        offset: [0, 60, 120, 180]
+    defaults:
+      run:
+        working-directory: benchmark_v2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Reconstruct pinned public inputs and model
+        run: |
+          mkdir -p inputs full_inputs output
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/vikash219/enterprise-knowledge-assistant/54e2f98693fcff993bf4402b861c4d393ab4b26d/corpus.json' -o inputs/corpus.json
+          python prepare_extended.py rag --source inputs/corpus.json --full --output full_inputs
+          curl -fsSL --retry 3 'https://raw.githubusercontent.com/vikash219/enterprise-knowledge-assistant/254f5e525b3b413113f8926bcbc93e1445e6a9b9/benchmark_v2/enterprise-retrieval-full.json' -o inputs/enterprise-retrieval-full.json
+          python -c 'import json; r=json.load(open("inputs/enterprise-retrieval-full.json")); assert r["sample"]==240 and r["task"]=="enterprise"'
+          curl -fsSL --retry 3 'https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf' -o inputs/model15.gguf
+          echo '6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e  inputs/model15.gguf' | sha256sum -c -
+      - name: Run shared model generation for both scopes
+        env:
+          OFFSET: ${{ matrix.offset }}
+        run: |
+          python -u shared_qa.py --data-dir full_inputs --rag rag-retrieval-full.json --enterprise inputs/enterprise-retrieval-full.json --model inputs/model15.gguf --threads 4 --offset "$OFFSET" --limit 60 --output output
+          python verify_models.py output/rag-full-report.json output/enterprise-full-report.json
+          python -c 'import json; ds=[json.load(open("output/"+t+"-full-report.json")) for t in ("rag","enterprise")]; assert all(d["sample"]==60 for d in ds); print(json.dumps([{k:v for k,v in d.items() if k!="rows"} for d in ds],indent=2))' >> "$GITHUB_STEP_SUMMARY"
+      - name: Emit verified compact reports
+        run: |
+          python - <<'PY'
+          import base64, gzip, hashlib, json
+          for task in ("rag","enterprise"):
+           raw=json.dumps(json.load(open("output/"+task+"-full-report.json")),separators=(",",":")).encode()
+           enc=base64.b64encode(gzip.compress(raw,mtime=0)).decode()
+           print("BENCHMARK_REPORT_TASK="+task)
+           print("BENCHMARK_REPORT_SHA256="+hashlib.sha256(raw).hexdigest())
+           for i in range(0,len(enc),2000):print("BENCHMARK_REPORT_PART="+enc[i:i+2000])
+           print("BENCHMARK_REPORT_END")
+          PY

@@ -10,7 +10,8 @@ def main(a):
  data=Path(a.data_dir);out=Path(a.output);out.mkdir(parents=True,exist_ok=True)
  docs={d["id"]:d for d in json.loads((data/"corpus-docs.json").read_text())}
  qs=json.loads((data/"qa.json").read_text());assert len({q["id"] for q in qs})==len(qs)
- if a.limit:qs=qs[:a.limit]
+ qs=qs[a.offset:a.offset+a.limit if a.limit else None]
+ assert qs
  names=["rag","enterprise"];paths=[Path(a.rag),Path(a.enterprise)]
  ranks={n:{r["id"]:r["top5"] for r in json.loads(p.read_text())["rows"]} for n,p in zip(names,paths)}
  with open(a.model,"rb") as f:sha=hashlib.file_digest(f,"sha256").hexdigest()
@@ -45,4 +46,4 @@ def main(a):
   report={"task":n,"mode":"actual local LLM generation, identical-prompt inference reuse across two scopes, literal source gate","model":model,"sample":len(rows),"joint_actual_inference_calls":actual,"joint_distinct_prompt_hashes":len(allkeys),"joint_eval_rows":2*len(rows),"reused_identical_prompts":sum(r["reused_identical_prompt"] for r in rows),"exact_match":statistics.mean(r["exact_match"] for r in rows),"mean_token_f1":statistics.mean(r["token_f1"] for r in rows),"source_exact_rate":statistics.mean(r["literal_source"] for r in rows),"gated_exact_match":statistics.mean(r["gated_exact"] for r in rows),"gated_mean_f1":statistics.mean(r["gated_f1"] for r in rows),"gold_context_hit_rate":statistics.mean(r["gold_context_hit"] for r in rows),"median_seconds":statistics.median(r["seconds"] for r in rows),"rows":rows}
   atomic(out/(n+"-full-report.json"),report)
 if __name__=="__main__":
- p=argparse.ArgumentParser();p.add_argument("--data-dir",required=True);p.add_argument("--rag",required=True);p.add_argument("--enterprise",required=True);p.add_argument("--model",required=True);p.add_argument("--threads",type=int,default=4);p.add_argument("--output",required=True);p.add_argument("--limit",type=int,default=0);main(p.parse_args())
+ p=argparse.ArgumentParser();p.add_argument("--data-dir",required=True);p.add_argument("--rag",required=True);p.add_argument("--enterprise",required=True);p.add_argument("--model",required=True);p.add_argument("--threads",type=int,default=4);p.add_argument("--output",required=True);p.add_argument("--limit",type=int,default=0);p.add_argument("--offset",type=int,default=0);main(p.parse_args())
