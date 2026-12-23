@@ -105,4 +105,28 @@ MIT license. See [contributing guidelines](CONTRIBUTING.md).
 
 ### Second local model
 
-Qwen2.5-1.5B-Instruct: 6 matched public-data pilot cases, exact match 50.00%, mean token F1 56.25%. Source reconstruction verified; full-split inference remains pending. [Results and reproducibility instructions](benchmark_v2/README.md).
+Qwen2.5-1.5B-Instruct: 6 matched public-data pilot cases, exact match 50.00%, mean token F1 56.25%. Source reconstruction verified; a larger-scale shadow evaluation is reported below. [Results and reproducibility instructions](benchmark_v2/README.md).
+
+## Verified larger-scale Qwen shadow benchmark (2026-12-23)
+
+The [GitHub Actions run](https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785) completed successfully. The 4 logs contained compressed report blocks; their uncompressed bytes matched the SHA-256 values printed by CI. The combined evaluation contains 240 distinct row IDs (no overlap between shards). Metrics were pooled across rows, not averaged across shard-level macro F1 values. The Qwen2.5-1.5B-Instruct model SHA-256 is `6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e`. This is a separate experimental shadow evaluation, not a change to the application default or a production certification.
+
+| Metric | Qwen 1.5B |
+|---|---:|
+| Exact match | 32.08% |
+| Mean token F1 | 48.30% |
+| Literal source rate | 55.00% |
+| Gated exact match | 30.42% |
+| Gated mean token F1 | 39.38% |
+| Gold context hit rate | 75.83% |
+
+240 SQuAD answerable rows per project. The shared RAG/Enterprise workflow evaluated 480 rows using 260 actual calls, reusing 220 identical prompts within shards. These are not 480 independent inference calls. Literal-source gating does not establish semantic correctness. The result supports improving the model and retrieval rather than claiming production-grade answers.
+
+### Report integrity
+
+| GitHub job | Uncompressed report SHA-256 |
+|---|---|
+| [158635636695](https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785/job/158635636695) | `e98e1fd45559612d78ee38ec56d5d2fd96095d37c498c054bd89ae5619f7513f` |
+| [158635637286](https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785/job/158635637286) | `c3862fdd34d2bba3d06978bff645881ec37e56f68e3779462abbfe6715a1e48f` |
+| [158635637315](https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785/job/158635637315) | `2a35eef1d6dcee60ddf8a5a7c18c51b94e55f037dfc878b660853114a11d641a` |
+| [158635637335](https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785/job/158635637335) | `a2e613f812a44bc98e3f0ed41ea757150b4c57710292c44f2bd82107f6a58c20` |
