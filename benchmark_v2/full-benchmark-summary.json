@@ -1,0 +1,30 @@
+{
+  "task": "rag",
+  "mode": "actual local LLM generation, identical-prompt inference reuse across two scopes, literal source gate",
+  "model": {
+    "name": "qwen2.5-1.5b-instruct",
+    "architecture": "qwen2",
+    "file_type": "15",
+    "sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "llama_cpp_python": "0.3.38",
+    "n_ctx": 1024,
+    "threads": 4,
+    "seed": 42,
+    "temperature": 0
+  },
+  "sample": 240,
+  "joint_actual_inference_calls": 260,
+  "joint_distinct_prompt_hashes": 260,
+  "joint_eval_rows": 480,
+  "reused_identical_prompts": 0,
+  "exact_match": 0.32083333333333336,
+  "mean_token_f1": 0.4829520471217986,
+  "source_exact_rate": 0.55,
+  "gated_exact_match": 0.30416666666666664,
+  "gated_mean_f1": 0.39382005642730794,
+  "gold_context_hit_rate": 0.7583333333333333,
+  "median_seconds": 1.5394,
+  "run_url": "https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785",
+  "row_report_sha256": "c6808e09e7842cc5bdb7d1f9afae3829653191166f38b38b9a52c616dadfce08",
+  "verification": "SHA256 of each job report verified; IDs equal frozen evaluation IDs; aggregate metrics recalculated. Classification input hashes and gold labels matched."
+}
